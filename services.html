@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Services | Sunrise Family Clinic, Karve Nagar Pune</title>
+  <meta name="description" content="Explore medical services at Sunrise Family Clinic in Karve Nagar, Pune: General Consultation, Child Care, Diabetes Management, Blood Pressure Checks, Vaccination, and Health Packages.">
+  
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. STICKY NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo" aria-label="Sunrise Family Clinic Home">
+        <div class="logo-icon-box">
+          <i class="fa-solid fa-sun-plant-wilt"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sunrise <span>Family Clinic</span></span>
+          <span class="brand-subtext">Karve Nagar, Pune</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Doctor</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary open-appointment-btn">
+          <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+        </button>
+        <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-overlay"></div>
+  <aside class="mobile-nav-drawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-logo">
+        <div class="logo-icon-box">
+          <i class="fa-solid fa-sun-plant-wilt"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sunrise <span>Clinic</span></span>
+        </div>
+      </div>
+      <button class="drawer-close-btn" aria-label="Close Mobile Navigation"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="about.html" class="mobile-nav-link"><i class="fa-solid fa-user-doctor"></i> About Doctor</a>
+      <a href="services.html" class="mobile-nav-link active"><i class="fa-solid fa-stethoscope"></i> Services</a>
+      <a href="gallery.html" class="mobile-nav-link"><i class="fa-solid fa-images"></i> Gallery</a>
+      <a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-location-dot"></i> Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button class="btn btn-primary open-appointment-btn" style="width: 100%;">
+        <i class="fa-solid fa-calendar-check"></i> Book Appointment
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       2. PAGE HEADER BANNER
+       ========================================================================= -->
+  <section class="hero-section" style="padding-top: calc(var(--header-height) + 2rem); padding-bottom: 3.5rem;">
+    <div class="container text-center">
+      <div class="badge-subtitle"><i class="fa-solid fa-stethoscope"></i> Clinical Services</div>
+      <h1 class="hero-title" style="font-size: 2.8rem; margin-bottom: 0.75rem;">
+        Comprehensive <span class="text-gradient">Healthcare Services</span>
+      </h1>
+      <p class="section-description">
+        Promoting health, preventing disease, and delivering evidence-based family care under one roof in Karve Nagar, Pune.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. DETAILED SERVICES GRID
+       ========================================================================= -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-wrapper"><i class="fa-solid fa-user-doctor"></i></div>
+          <h3 class="service-title">General Consultation</h3>
+          <p class="service-desc">
+            Primary care consultations for acute infections, viral fever, seasonal cold, respiratory distress, stomach ailments, body pain, and general health evaluations.
+          </p>
+          <ul style="margin-bottom: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Comprehensive physical examination</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Minimal necessary medication policy</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Follow-up review and guidance</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">
+            <i class="fa-solid fa-calendar-plus"></i> Book Consultation
+          </button>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-wrapper"><i class="fa-solid fa-child-reaching"></i></div>
+          <h3 class="service-title">Child Healthcare</h3>
+          <p class="service-desc">
+            Gentle pediatric consultations tailored for toddlers, young children, and teenagers. Focus on growth milestones and childhood infections.
+          </p>
+          <ul style="margin-bottom: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Pediatric fever & cough care</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Growth & weight tracking</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Friendly & comforting setup</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">
+            <i class="fa-solid fa-calendar-plus"></i> Book Child Consultation
+          </button>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-wrapper"><i class="fa-solid fa-kit-medical"></i></div>
+          <h3 class="service-title">Diabetes Management</h3>
+          <p class="service-desc">
+            Structured monitoring and lifestyle intervention for Type 1, Type 2, and Gestational Diabetes to maintain healthy HbA1c blood sugar levels.
+          </p>
+          <ul style="margin-bottom: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Fasting & PP glucose screening</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Personalized diet chart planning</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Organ complication prevention</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">
+            <i class="fa-solid fa-calendar-plus"></i> Book Diabetes Review
+          </button>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-wrapper"><i class="fa-solid fa-heart-pulse"></i></div>
+          <h3 class="service-title">Blood Pressure Check</h3>
+          <p class="service-desc">
+            Hypertension screening and cardiovascular health checks. Continuous monitoring to regulate blood pressure and prevent cardiac stress.
+          </p>
+          <ul style="margin-bottom: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Accurate BP tracking</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Stress & salt reduction guidance</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Routine prescription adjustment</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">
+            <i class="fa-solid fa-calendar-plus"></i> Check Blood Pressure
+          </button>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-wrapper"><i class="fa-solid fa-syringe"></i></div>
+          <h3 class="service-title">Vaccination</h3>
+          <p class="service-desc">
+            Certified immunization for infants, children, adults, and senior citizens against Flu, Typhoid, Hepatitis, Tetanus, and Pneumococcal conditions.
+          </p>
+          <ul style="margin-bottom: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> IAP immunisation chart compliance</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Temperature-regulated cold chain</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Adult booster vaccines</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">
+            <i class="fa-solid fa-calendar-plus"></i> Schedule Vaccination
+          </button>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="glass-card service-card">
+          <div class="service-icon-wrapper"><i class="fa-solid fa-file-waveform"></i></div>
+          <h3 class="service-title">Preventive Health Checkups</h3>
+          <p class="service-desc">
+            Proactive full-body wellness evaluations designed to catch health risks early, including CBC, Lipid Profile, Kidney Function, and Liver Function tests.
+          </p>
+          <ul style="margin-bottom: 1.5rem; color: var(--text-muted); font-size: 0.9rem; line-height: 1.8;">
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Comprehensive blood test interpretation</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Customized lifestyle report</li>
+            <li><i class="fa-solid fa-check" style="color: var(--accent-green);"></i> Doctor consultation included</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">
+            <i class="fa-solid fa-calendar-plus"></i> Book Health Package
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. PREVENTIVE CARE PACKAGES
+       ========================================================================= -->
+  <section class="section-padding" style="background: var(--bg-card-alt);">
+    <div class="container">
+      <div class="text-center">
+        <div class="badge-subtitle"><i class="fa-solid fa-cubes"></i> Wellness Packages</div>
+        <h2 class="section-title">Curated Health <span class="text-gradient">Checkup Packages</span></h2>
+        <p class="section-description">
+          Affordable preventive diagnostic packages suited for different family members.
+        </p>
+      </div>
+
+      <div class="why-features-grid" style="margin-top: 3rem;">
+        <div class="glass-card" style="padding: 2rem;">
+          <div class="badge-subtitle" style="margin-bottom: 0.5rem;">Basic Wellness</div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Executive Health Checkup</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.25rem;">Ideal for working adults looking for annual preventive monitoring.</p>
+          <ul style="color: var(--text-main); font-size: 0.92rem; line-height: 2; margin-bottom: 1.5rem;">
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Blood Pressure & Pulse Check</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Fasting Blood Sugar Test</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Complete Blood Count (CBC)</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Lipid Profile Analysis</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Doctor Consultation</li>
+          </ul>
+          <button class="btn btn-primary open-appointment-btn" style="width: 100%;">Select Package</button>
+        </div>
+
+        <div class="glass-card" style="padding: 2rem; border: 2px solid var(--accent-teal);">
+          <div class="badge-subtitle" style="background: var(--accent-teal); color: #fff;">Most Popular</div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Senior Citizen Package</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.25rem;">Comprehensive screening for adults above 50 years.</p>
+          <ul style="color: var(--text-main); font-size: 0.92rem; line-height: 2; margin-bottom: 1.5rem;">
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Full Diabetic & BP Panel</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Kidney & Liver Function Tests</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Thyroid Screening (TSH)</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Joint & Bone Health Evaluation</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Doctor Follow-up Consultation</li>
+          </ul>
+          <button class="btn btn-teal open-appointment-btn" style="width: 100%;">Select Package</button>
+        </div>
+
+        <div class="glass-card" style="padding: 2rem;">
+          <div class="badge-subtitle" style="margin-bottom: 0.5rem;">Pediatric Care</div>
+          <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Child Growth & Immunity</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1.25rem;">Specially created for infants and growing children.</p>
+          <ul style="color: var(--text-main); font-size: 0.92rem; line-height: 2; margin-bottom: 1.5rem;">
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Physical Growth & Height/Weight Chart</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Vaccination Record Audit</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Nutritional Assessment</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Vision & Hearing Screening</li>
+            <li><i class="fa-solid fa-check-circle" style="color: var(--accent-teal);"></i> Pediatric Guidance Consultation</li>
+          </ul>
+          <button class="btn btn-primary open-appointment-btn" style="width: 100%;">Select Package</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. CALL TO ACTION BANNER
+       ========================================================================= -->
+  <section class="cta-banner-section">
+    <div class="container cta-banner-container">
+      <h2 class="cta-banner-title">Need Personalized Medical Guidance?</h2>
+      <p class="cta-banner-text">
+        Book an appointment with Dr. Rahul Sharma (MBBS) at Sunrise Family Clinic today.
+      </p>
+      <div class="cta-banner-buttons">
+        <button class="btn btn-teal open-appointment-btn">
+          <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+        </button>
+        <a href="tel:+919876511111" class="btn btn-white">
+          <i class="fa-solid fa-phone"></i> Call Now (+91 98765 11111)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. MULTI-COLUMN FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-about">
+          <div class="brand-logo" style="margin-bottom: 1.25rem;">
+            <div class="logo-icon-box">
+              <i class="fa-solid fa-sun-plant-wilt"></i>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name" style="color: #ffffff;">Sunrise <span>Clinic</span></span>
+            </div>
+          </div>
+          <p class="footer-about-text">
+            Sunrise Family Clinic provides trusted, personalized medical care led by Dr. Rahul Sharma (MBBS). Serving families across Karve Nagar & Pune.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/919876511111" class="social-icon-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Doctor</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links-list">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> General Consultation</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Child Healthcare</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Vaccination</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Health Checkups</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Diabetes Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact Us</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Karve Nagar, Pune, Maharashtra 411052</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 98765 11111</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>appointments@sunriseclinic.in</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-clock"></i>
+              <span>Mon – Sat: 9:00 AM – 1:00 PM | 5:00 PM – 9:00 PM<br><small style="color: #ef4444;">Sunday Closed</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>© 2026 Sunrise Family Clinic. All Rights Reserved.</p>
+        <p>Designed with care for family wellness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       APPOINTMENT BOOKING MODAL
+       ========================================================================= -->
+  <div class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <h2 class="modal-title">Book An Appointment</h2>
+      <p class="modal-subtitle">Fill in your details and select your preferred slot for Dr. Rahul Sharma.</p>
+
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="modalFullName">Full Name *</label>
+          <input type="text" id="modalFullName" class="form-input" placeholder="e.g. Aniket Sharma" required>
+        </div>
+
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="modalPhone">Phone Number *</label>
+            <input type="tel" id="modalPhone" class="form-input" placeholder="+91 98765 00000" required>
+          </div>
+          <div class="form-group">
+            <label for="modalEmail">Email Address</label>
+            <input type="email" id="modalEmail" class="form-input" placeholder="name@example.com">
+          </div>
+        </div>
+
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="modalService">Select Service *</label>
+            <select id="modalService" class="form-select" required>
+              <option value="">Choose a service...</option>
+              <option value="General Consultation">General Consultation</option>
+              <option value="Child Healthcare">Child Healthcare</option>
+              <option value="Diabetes Management">Diabetes Management</option>
+              <option value="Blood Pressure Check">Blood Pressure Check</option>
+              <option value="Vaccination">Vaccination</option>
+              <option value="Preventive Health Checkup">Preventive Health Checkup</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="modalDate">Preferred Date *</label>
+            <input type="date" id="modalDate" class="form-input" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="modalTimeSlot">Preferred Time Slot *</label>
+          <select id="modalTimeSlot" class="form-select" required>
+            <option value="">Select time slot...</option>
+            <option value="Morning: 9:00 AM - 11:00 AM">Morning: 9:00 AM - 11:00 AM</option>
+            <option value="Morning: 11:00 AM - 1:00 PM">Morning: 11:00 AM - 1:00 PM</option>
+            <option value="Evening: 5:00 PM - 7:00 PM">Evening: 5:00 PM - 7:00 PM</option>
+            <option value="Evening: 7:00 PM - 9:00 PM">Evening: 7:00 PM - 9:00 PM</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="modalNotes">Brief Symptoms / Notes</label>
+          <textarea id="modalNotes" class="form-textarea" placeholder="Describe any specific symptoms or questions..." style="min-height: 80px;"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+          <i class="fa-solid fa-paper-plane"></i> Confirm Appointment Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Gallery | Sunrise Family Clinic, Karve Nagar Pune</title>
+  <meta name="description" content="View the modern facilities, consultation room, reception area, medical equipment, and patient care environment at Sunrise Family Clinic in Karve Nagar, Pune.">
+  
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. STICKY NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo" aria-label="Sunrise Family Clinic Home">
+        <div class="logo-icon-box">
+          <i class="fa-solid fa-sun-plant-wilt"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sunrise <span>Family Clinic</span></span>
+          <span class="brand-subtext">Karve Nagar, Pune</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Doctor</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary open-appointment-btn">
+          <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+        </button>
+        <button class="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-overlay"></div>
+  <aside class="mobile-nav-drawer">
+    <div class="mobile-drawer-header">
+      <div class="brand-logo">
+        <div class="logo-icon-box">
+          <i class="fa-solid fa-sun-plant-wilt"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Sunrise <span>Clinic</span></span>
+        </div>
+      </div>
+      <button class="drawer-close-btn" aria-label="Close Mobile Navigation"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="about.html" class="mobile-nav-link"><i class="fa-solid fa-user-doctor"></i> About Doctor</a>
+      <a href="services.html" class="mobile-nav-link"><i class="fa-solid fa-stethoscope"></i> Services</a>
+      <a href="gallery.html" class="mobile-nav-link active"><i class="fa-solid fa-images"></i> Gallery</a>
+      <a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-location-dot"></i> Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button class="btn btn-primary open-appointment-btn" style="width: 100%;">
+        <i class="fa-solid fa-calendar-check"></i> Book Appointment
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       2. PAGE HEADER BANNER
+       ========================================================================= -->
+  <section class="hero-section" style="padding-top: calc(var(--header-height) + 2rem); padding-bottom: 3.5rem;">
+    <div class="container text-center">
+      <div class="badge-subtitle"><i class="fa-solid fa-images"></i> Photo Gallery</div>
+      <h1 class="hero-title" style="font-size: 2.8rem; margin-bottom: 0.75rem;">
+        Explore Our <span class="text-gradient">Clinic Environment</span>
+      </h1>
+      <p class="section-description">
+        Take a virtual tour of Sunrise Family Clinic. Designed for maximum hygiene, patient privacy, and clinical comfort.
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. FILTERABLE GALLERY SECTION
+       ========================================================================= -->
+  <section class="section-padding">
+    <div class="container">
+      <!-- Category Filter Tabs -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="reception">Reception Area</button>
+        <button class="filter-btn" data-filter="consultation">Consultation Room</button>
+        <button class="filter-btn" data-filter="waiting">Waiting Area</button>
+        <button class="filter-btn" data-filter="equipment">Medical Equipment</button>
+        <button class="filter-btn" data-filter="exterior">Clinic Exterior</button>
+        <button class="filter-btn" data-filter="care">Patient Care</button>
+      </div>
+
+      <!-- Gallery Photo Grid -->
+      <div class="gallery-grid">
+        <!-- Photo 1: Reception -->
+        <div class="gallery-item" data-category="reception">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="Modern Reception Area">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Reception Area</span>
+            <h3 class="gallery-title">Welcoming Reception & Help Desk</h3>
+          </div>
+          <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <!-- Photo 2: Consultation Room -->
+        <div class="gallery-item" data-category="consultation">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Doctor Consultation Room">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Consultation Room</span>
+            <h3 class="gallery-title">Dr. Rahul Sharma's Consultation Room</h3>
+          </div>
+          <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <!-- Photo 3: Waiting Lounge -->
+        <div class="gallery-item" data-category="waiting">
+          <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800&q=80" alt="Clinic Waiting Lounge">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Waiting Area</span>
+            <h3 class="gallery-title">Air-Conditioned Patient Waiting Lounge</h3>
+          </div>
+          <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <!-- Photo 4: Medical Equipment -->
+        <div class="gallery-item" data-category="equipment">
+          <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80" alt="Diagnostic Equipment">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Medical Equipment</span>
+            <h3 class="gallery-title">State-of-the-Art Diagnostic Devices</h3>
+          </div>
+          <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <!-- Photo 5: Clinic Exterior -->
+        <div class="gallery-item" data-category="exterior">
+          <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=800&q=80" alt="Sunrise Family Clinic Building Exterior">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Clinic Exterior</span>
+            <h3 class="gallery-title">Clinic Facade & Entry in Karve Nagar</h3>
+          </div>
+          <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+
+        <!-- Photo 6: Patient Care -->
+        <div class="gallery-item" data-category="care">
+          <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=800&q=80" alt="Patient Health Checkup">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Patient Care</span>
+            <h3 class="gallery-title">Personalized & Empathetic Patient Care</h3>
+          </div>
+          <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal">
+    <button class="lightbox-close" aria-label="Close Lightbox"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" src="" alt="Enlarged photo">
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       4. CALL TO ACTION BANNER
+       ========================================================================= -->
+  <section class="cta-banner-section">
+    <div class="container cta-banner-container">
+      <h2 class="cta-banner-title">Visit Sunrise Family Clinic In Karve Nagar</h2>
+      <p class="cta-banner-text">
+        Experience modern healthcare facilities, hygienic standards, and compassionate medical guidance.
+      </p>
+      <div class="cta-banner-buttons">
+        <button class="btn btn-teal open-appointment-btn">
+          <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+        </button>
+        <a href="tel:+919876511111" class="btn btn-white">
+          <i class="fa-solid fa-phone"></i> Call Now (+91 98765 11111)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. MULTI-COLUMN FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col-about">
+          <div class="brand-logo" style="margin-bottom: 1.25rem;">
+            <div class="logo-icon-box">
+              <i class="fa-solid fa-sun-plant-wilt"></i>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name" style="color: #ffffff;">Sunrise <span>Clinic</span></span>
+            </div>
+          </div>
+          <p class="footer-about-text">
+            Sunrise Family Clinic provides trusted, personalized medical care led by Dr. Rahul Sharma (MBBS). Serving families across Karve Nagar & Pune.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/919876511111" class="social-icon-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Doctor</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links-list">
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> General Consultation</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Child Healthcare</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Vaccination</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Health Checkups</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right"></i> Diabetes Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact Us</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Karve Nagar, Pune, Maharashtra 411052</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>+91 98765 11111</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>appointments@sunriseclinic.in</span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="fa-solid fa-clock"></i>
+              <span>Mon – Sat: 9:00 AM – 1:00 PM | 5:00 PM – 9:00 PM<br><small style="color: #ef4444;">Sunday Closed</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>© 2026 Sunrise Family Clinic. All Rights Reserved.</p>
+        <p>Designed with care for family wellness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       APPOINTMENT BOOKING MODAL
+       ========================================================================= -->
+  <div class="modal-overlay">
+    <div class="modal-container">
+      <button class="modal-close-btn" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <h2 class="modal-title">Book An Appointment</h2>
+      <p class="modal-subtitle">Fill in your details and select your preferred slot for Dr. Rahul Sharma.</p>
+
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="modalFullName">Full Name *</label>
+          <input type="text" id="modalFullName" class="form-input" placeholder="e.g. Aniket Sharma" required>
+        </div>
+
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="modalPhone">Phone Number *</label>
+            <input type="tel" id="modalPhone" class="form-input" placeholder="+91 98765 00000" required>
+          </div>
+          <div class="form-group">
+            <label for="modalEmail">Email Address</label>
+            <input type="email" id="modalEmail" class="form-input" placeholder="name@example.com">
+          </div>
+        </div>
+
+        <div class="form-group-row">
+          <div class="form-group">
+            <label for="modalService">Select Service *</label>
+            <select id="modalService" class="form-select" required>
+              <option value="">Choose a service...</option>
+              <option value="General Consultation">General Consultation</option>
+              <option value="Child Healthcare">Child Healthcare</option>
+              <option value="Diabetes Management">Diabetes Management</option>
+              <option value="Blood Pressure Check">Blood Pressure Check</option>
+              <option value="Vaccination">Vaccination</option>
+              <option value="Preventive Health Checkup">Preventive Health Checkup</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="modalDate">Preferred Date *</label>
+            <input type="date" id="modalDate" class="form-input" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="modalTimeSlot">Preferred Time Slot *</label>
+          <select id="modalTimeSlot" class="form-select" required>
+            <option value="">Select time slot...</option>
+            <option value="Morning: 9:00 AM - 11:00 AM">Morning: 9:00 AM - 11:00 AM</option>
+            <option value="Morning: 11:00 AM - 1:00 PM">Morning: 11:00 AM - 1:00 PM</option>
+            <option value="Evening: 5:00 PM - 7:00 PM">Evening: 5:00 PM - 7:00 PM</option>
+            <option value="Evening: 7:00 PM - 9:00 PM">Evening: 7:00 PM - 9:00 PM</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="modalNotes">Brief Symptoms / Notes</label>
+          <textarea id="modalNotes" class="form-textarea" placeholder="Describe any specific symptoms or questions..." style="min-height: 80px;"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+          <i class="fa-solid fa-paper-plane"></i> Confirm Appointment Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <button class="scroll-top-btn" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="js/script.js"></script>
+</body>
+</html>
